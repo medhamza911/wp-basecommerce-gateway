@@ -1,0 +1,15 @@
+<?php
+/**
+ * Asset file for BaseCommerce Blocks checkout script
+ */
+return array(
+    'dependencies' => array(
+        'react',
+        'wc-blocks-registry',
+        'wc-settings',
+        'wp-element',
+        'wp-html-entities',
+        'wp-i18n',
+    ),
+    'version' => '1.0.0',
+);
